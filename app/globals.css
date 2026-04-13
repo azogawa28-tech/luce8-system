@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300;1,400&family=Noto+Sans+JP:wght@300;400;500&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --rose: #e8c4c4;
+  --blush: #f5e6e6;
+  --nude: #f0e8e0;
+  --deep: #8a6a6a;
+  --text: #4a3a3a;
+  --light: #faf6f4;
+  --gold: #c9a96e;
+  --border: rgba(138,106,106,0.15);
+  --green: #4a7c6a;
+  --green-light: #e8f0ec;
+  --green-border: rgba(74,124,106,0.2);
+}
+
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+  background: var(--light);
+  color: var(--text);
+  min-height: 100vh;
+}
